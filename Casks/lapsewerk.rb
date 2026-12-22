@@ -1,6 +1,6 @@
 cask "lapsewerk" do
-  version "0.4.0"
-  sha256 "981f47d490b148136f273aed39966e38b0d454b8a0b6f56c9022d1d3be6dd084"
+  version "0.4.1"
+  sha256 "0725ec241f0cd82196911c1eee1151936d90051d8dccd3493e8012cda875da08"
 
   url "https://github.com/t-kramarczyk/lapsewerk/releases/download/v#{version}/Lapsewerk-#{version}.dmg"
   name "Lapsewerk"
